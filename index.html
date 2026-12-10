@@ -15,114 +15,142 @@
 body {
     min-height: 100vh;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     padding: 25px 15px;
     font-family: Arial, sans-serif;
     color: white;
     background:
-      radial-gradient(ellipse at top, #102d64 0%, transparent 55%),
-      linear-gradient(145deg, #02040b, #050d20 55%, #01030a);
+      radial-gradient(ellipse at 50% 15%, #12366d 0%, transparent 50%),
+      linear-gradient(145deg, #020611, #07152d, #01040b);
 }
 
 .container {
     width: 100%;
-    max-width: 410px;
+    max-width: 420px;
+    padding: 30px 23px;
     text-align: center;
-    padding: 30px 22px;
-    background: rgba(5, 14, 34, 0.82);
-    border: 1px solid rgba(40, 125, 255, 0.35);
+    background: rgba(5, 16, 38, .88);
+    border: 1px solid rgba(55, 135, 255, .35);
     border-radius: 25px;
-    box-shadow: 0 0 35px rgba(0, 100, 255, 0.18),
-                0 0 90px rgba(0, 55, 160, 0.12);
+    box-shadow: 0 0 35px rgba(0, 100, 255, .2),
+                0 0 80px rgba(0, 65, 180, .12);
 }
 
 .logo {
-    width: 190px;
-    height: 190px;
+    width: 210px;
+    height: 210px;
     object-fit: contain;
     display: block;
-    margin: 0 auto 20px;
-    filter: drop-shadow(0 0 18px rgba(0, 110, 255, 0.75));
+    margin: 0 auto 18px;
 }
 
 h1 {
     font-size: 27px;
     letter-spacing: 2px;
     margin-bottom: 8px;
-    color: #ffffff;
-    text-shadow: 0 0 15px #126cff;
+    text-shadow: 0 0 15px #167cff;
 }
 
 .subtitle {
-    color: #8fbaff;
-    font-size: 13px;
+    font-size: 12px;
+    color: #8dbaff;
+    letter-spacing: 3px;
     margin-bottom: 27px;
-    letter-spacing: 2px;
 }
 
 .social-links {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 13px;
 }
 
 .social-links a {
-    display: block;
+    min-height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    padding: 15px;
     text-decoration: none;
-    color: #eaf3ff;
-    background: linear-gradient(120deg,
-        rgba(10, 35, 78, 0.95),
-        rgba(5, 17, 42, 0.95));
-    border: 1px solid rgba(54, 135, 255, 0.42);
-    border-radius: 14px;
-    padding: 17px;
+    color: #f4f8ff;
     font-size: 16px;
     font-weight: bold;
-    box-shadow: 0 5px 18px rgba(0, 55, 160, 0.18);
-    transition: 0.3s ease;
+    background: linear-gradient(120deg, #102d5c, #07162f);
+    border: 1px solid rgba(65, 145, 255, .4);
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 65, 180, .16);
+    transition: .3s ease;
 }
 
 .social-links a:hover {
     transform: translateY(-3px);
-    border-color: #2587ff;
-    box-shadow: 0 0 22px rgba(0, 110, 255, 0.55);
-    background: linear-gradient(120deg, #103c80, #071a3c);
+    border-color: #268aff;
+    box-shadow: 0 0 23px rgba(0, 110, 255, .5);
+    background: linear-gradient(120deg, #164587, #0a2045);
+}
+
+.social-links img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
 footer {
     margin-top: 25px;
-    color: #607da9;
-    font-size: 12px;
+    color: #7189ad;
+    font-size: 11px;
 }
 </style>
 </head>
 
 <body>
+
 <div class="container">
 
-    <!-- এখানে তোমার আসল লোগোর ফাইলের নাম বসাবে -->
-    <img class="logo"
-         src="YOUR-LOGO-FILENAME.png"
-         alt="SH Trader Official Logo">
+    <!-- YOUR NEW ORIGINAL LOGO -->
+    <img
+      class="logo"
+      src="https://i.ibb.co/v41XB6Nx/20261210-145801.png"
+      alt="SH Trader Official Logo"
+    >
 
     <h1>SH TRADER</h1>
-    <p class="subtitle">OFFICIAL SOCIAL LINKS</p>
+    <p class="subtitle">OFFICIAL WEBSITE</p>
 
     <div class="social-links">
-        <a href="https://t.me/+BRo_fgu5QztjNWNl" target="_blank">✈ Telegram Channel 1</a>
 
-        <a href="https://t.me/+ePjiSkL6cw5mYTM1" target="_blank">✈ Telegram Channel 2</a>
+        <a href="https://t.me/+BRo_fgu5QztjNWNl" target="_blank" rel="noopener">
+            <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram">
+            Telegram Channel 1
+        </a>
 
-        <a href="https://www.youtube.com/@TraderSompod" target="_blank">▶ YouTube</a>
+        <a href="https://t.me/+ePjiSkL6cw5mYTM1" target="_blank" rel="noopener">
+            <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram">
+            Telegram Channel 2
+        </a>
 
-        <a href="https://www.facebook.com/share/1DyBCYfHLq/" target="_blank">f Facebook</a>
+        <a href="https://www.youtube.com/@TraderSompod" target="_blank" rel="noopener">
+            <img src="https://cdn.simpleicons.org/youtube/FF0033" alt="YouTube">
+            YouTube
+        </a>
 
-        <a href="https://vm.tiktok.com/ZS95GbhwowDpn-DuAn5/" target="_blank">♪ TikTok</a>
+        <a href="https://www.facebook.com/share/1DyBCYfHLq/" target="_blank" rel="noopener">
+            <img src="https://cdn.simpleicons.org/facebook/0866FF" alt="Facebook">
+            Facebook
+        </a>
+
+        <a href="https://vm.tiktok.com/ZS95GbhwowDpn-DuAn5/" target="_blank" rel="noopener">
+            <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok">
+            TikTok
+        </a>
+
     </div>
 
-    <footer>© SH Trader Official | All Rights Reserved</footer>
+    <footer>© SH TRADER OFFICIAL</footer>
 
 </div>
+
 </body>
 </html>
